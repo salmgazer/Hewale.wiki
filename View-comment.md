@@ -1,0 +1,1 @@
+The view comment function is also in my administrator_controller.php class. It allows users to view comments posted up by both parties, example; an admin can view a comment posted by a nurse, and a nurse can view a comment posted by an admin. Both parties are allowed to reply to the comments posted. Comments are viewed based on their comment_id
