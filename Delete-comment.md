@@ -1,2 +1,2 @@
-The delete comment function allows the user, either a nurse or an admin to delete a comment he/she has posted.
+This function is in my administrator_controller.php class. The delete comment function allows the user, either a nurse or an admin to delete a comment he/she has posted.
 The comments are deleted from the database based on their comment_id. However, one cannot delete a comment posted by another user. Example; a nurse cannot delete a comment posted by an admin, and vice versa. When a user deletes a comment he/she has posted, he is notified of a successful comment deletion, however, when the user attempts to delete a comment posted by another user, he/she is notified, and disallowed.
