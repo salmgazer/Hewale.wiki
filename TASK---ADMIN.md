@@ -1,0 +1,1 @@
+This give a detailed analysis of the main functional requirement implemented for this project.This describes the various privileges an admin has thus,he can add a nurse or task, he can delete a nurse or task and he can update both a nurse and task.
